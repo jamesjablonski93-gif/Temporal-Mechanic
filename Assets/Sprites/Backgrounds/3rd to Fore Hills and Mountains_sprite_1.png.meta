@@ -1,19 +1,10 @@
 fileFormatVersion: 2
-guid: 8fab5ab80c41bb246bb8305b56b314b0
+guid: f9e2863245c2a89428ac97473d52561b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4388576092417356560
-    second: Front Facing Mechanic_0
-  - first:
-      213: -4151961717051513622
-    second: Front Facing Mechanic_1
-  - first:
-      213: -4481580003806624989
-    second: Front Facing Mechanic_2
-  - first:
-      213: 3832223331514574263
-    second: Front Facing Mechanic_3
+      213: -5804489787594246939
+    second: 3rd to Fore Hills and Mountains_sprite_1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,18 +40,18 @@ TextureImporter:
     filterMode: 0
     aniso: 1
     mipBias: 0
-    wrapU: 1
-    wrapV: 1
-    wrapW: 1
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 32
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -124,89 +115,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Front Facing Mechanic_0
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 32
-        width: 32
-        height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0fc01bdab45a813c0800000000000000
-      internalID: -4388576092417356560
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Front Facing Mechanic_1
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 32
-        width: 32
-        height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae4af1ef0d44166c0800000000000000
-      internalID: -4151961717051513622
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Front Facing Mechanic_2
+      name: 3rd to Fore Hills and Mountains_sprite_1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 32
-        height: 32
+        width: 320
+        height: 176
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 323cc902bba3ec1c0800000000000000
-      internalID: -4481580003806624989
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Front Facing Mechanic_3
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 0
-        width: 32
-        height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7b5e3e6e0dace2530800000000000000
-      internalID: 3832223331514574263
+      spriteID: 5e4ff0caa4f427fa0800000000000000
+      internalID: -5804489787594246939
       vertices: []
       indices: 
       edges: []
@@ -215,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 021a644091794fc4c99f445e68f083c6
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -223,14 +148,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Front Facing Mechanic_0: -4388576092417356560
-      Front Facing Mechanic_1: -4151961717051513622
-      Front Facing Mechanic_2: -4481580003806624989
-      Front Facing Mechanic_3: 3832223331514574263
+      3rd to Fore Hills and Mountains_sprite_1_0: -5804489787594246939
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

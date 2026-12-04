@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f9e2863245c2a89428ac97473d52561b
+guid: 2899b78b3bcc5f246b4e8a964fbafdc4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5804489787594246939
-    second: 3rd to Fore Hills and Mountains_sprite_1_0
+      213: -502505197147600756
+    second: 2nd to Foreground Green Hills_sprite_1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -40,15 +40,15 @@ TextureImporter:
     filterMode: 0
     aniso: 1
     mipBias: 0
-    wrapU: 1
-    wrapV: 1
-    wrapW: 1
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 16
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 3rd to Fore Hills and Mountains_sprite_1_0
+      name: 2nd to Foreground Green Hills_sprite_1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 320
-        height: 176
+        height: 79
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5e4ff0caa4f427fa0800000000000000
-      internalID: -5804489787594246939
+      spriteID: c88ca328f2eb609f0800000000000000
+      internalID: -502505197147600756
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      3rd to Fore Hills and Mountains_sprite_1_0: -5804489787594246939
+      2nd to Foreground Green Hills_sprite_1_0: -502505197147600756
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

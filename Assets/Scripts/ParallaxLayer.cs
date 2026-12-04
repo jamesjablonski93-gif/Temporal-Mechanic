@@ -11,7 +11,7 @@ public class ParallaxLayer : MonoBehaviour
     void Start()
     {
         startPos = transform.position.x;
-        length = GetComponent<SpriteRenderer>().bounds.size.x;
+        length = GetComponent<SpriteRenderer>().bounds.size.x / 3f;
     }
 
     void Update()

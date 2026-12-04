@@ -13,11 +13,14 @@ public class PlayerMovement : MonoBehaviour
     public static float HorizontalInput { get; private set; }
 
     private Rigidbody2D rb;
+    private Animator anim; // 1. Store a reference to
     private bool isGrounded;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        // 2. Grab the Animator attached to PlayerElf
+        anim = GetComponent<Animator>();
     }
 
     void Update()
@@ -40,11 +43,16 @@ public class PlayerMovement : MonoBehaviour
                 rb.linearVelocity = new Vector2(0f, jumpForce);
             }
         }
+
+        // 3. Send HorizontalInput (-1, 0, or 1) to the Animator's MoveX parameter
+        anim.SetFloat("MoveX", HorizontalInput);
     }
 
     void OnDrawGizmosSelected()
     {
-        if (groundCheck == null) return;
+        if (groundCheck == null) {
+            return;
+        }
         Gizmos.color = Color.green;
         Gizmos.DrawWireSphere(groundCheck.position, checkRadius);
     }

@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: 2899b78b3bcc5f246b4e8a964fbafdc4
+guid: 7b08e43d1a8c456418cb6d3a481085bb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -502505197147600756
-    second: 2nd to Foreground Green Hills_sprite_1_0
+      213: 9130473328210036772
+    second: Right Facing Mechanic_0
+  - first:
+      213: 4913688502010623305
+    second: Right Facing Mechanic_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,7 +52,7 @@ TextureImporter:
   spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
-  alignment: 0
+  alignment: 9
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
@@ -115,23 +118,45 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 2nd to Foreground Green Hills_sprite_1_0
+      name: Right Facing Mechanic_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 320
-        height: 79
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c88ca328f2eb609f0800000000000000
-      internalID: -502505197147600756
+      spriteID: 428432fdd15f5be70800000000000000
+      internalID: 9130473328210036772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Right Facing Mechanic_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945b343a8ade03440800000000000000
+      internalID: 4913688502010623305
       vertices: []
       indices: 
       edges: []
@@ -140,7 +165,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: d6c4f1e2d083a2f4197cf0428ff09a77
     internalID: 0
     vertices: []
     indices: 
@@ -148,9 +173,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      2nd to Foreground Green Hills_sprite_1_0: -502505197147600756
+      Right Facing Mechanic_0: 9130473328210036772
+      Right Facing Mechanic_1: 4913688502010623305
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 7b08e43d1a8c456418cb6d3a481085bb
+guid: 2834265cd8e8ed74b8b70d10757eb874
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 9130473328210036772
-    second: Right Facing Mechanic_0
-  - first:
-      213: 4913688502010623305
-    second: Right Facing Mechanic_1
+      213: -8496166525648480316
+    second: Foreground_sprite_1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -43,18 +40,18 @@ TextureImporter:
     filterMode: 0
     aniso: 1
     mipBias: 0
-    wrapU: 1
-    wrapV: 1
-    wrapW: 1
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 32
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -118,45 +115,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Right Facing Mechanic_0
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 32
-        width: 32
-        height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 428432fdd15f5be70800000000000000
-      internalID: 9130473328210036772
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Right Facing Mechanic_1
+      name: Foreground_sprite_1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 32
-        height: 32
+        width: 320
+        height: 162
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 945b343a8ade03440800000000000000
-      internalID: 4913688502010623305
+      spriteID: 4c7582e3f8d871a80800000000000000
+      internalID: -8496166525648480316
       vertices: []
       indices: 
       edges: []
@@ -165,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: d6c4f1e2d083a2f4197cf0428ff09a77
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -173,12 +148,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Right Facing Mechanic_0: 9130473328210036772
-      Right Facing Mechanic_1: 4913688502010623305
+      Foreground_sprite_1_0: -8496166525648480316
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
