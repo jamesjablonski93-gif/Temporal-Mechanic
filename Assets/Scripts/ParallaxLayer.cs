@@ -16,11 +16,11 @@ public class ParallaxLayer : MonoBehaviour
 
     void Update()
     {
-        // Move opposite to player input (pressing Right scrolls world Left)
+        //Move opposite to player input (pressing Right scrolls world Left)
         float moveAmount = -PlayerMovement.HorizontalInput * scrollSpeed * Time.deltaTime;
         transform.position += new Vector3(moveAmount, 0f, 0f);
 
-        // Seamlessly wrap around when shifted by one full sprite width
+        //Seamlessly wrap around when shifted by one full sprite width
         if (transform.position.x <= startPos - length)
         {
             transform.position += new Vector3(length, 0f, 0f);
