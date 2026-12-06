@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "GitHub.slnx",
+    "dotnet.defaultSolution": "Temporal Mechanic.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }

@@ -237,7 +237,7 @@ GameObject:
   - component: {fileID: 382561687}
   - component: {fileID: 382561686}
   m_Layer: 0
-  m_Name: DwarfSpawner
+  m_Name: EnemySpawner
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -256,6 +256,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DwarfSpawner
   dwarfPrefab: {fileID: 6123053884708451796, guid: 869ca46982413ec47b988a3fb6679aaf, type: 3}
+  wizardPrefab: {fileID: 3773598494322685941, guid: 61dde0f5a8f96d2418def98b9281b957, type: 3}
+  dwarvesPerWizard: 6
   minSpawnTime: 4
   maxSpawnTime: 4.1
   extraRightOffset: 10
@@ -658,7 +660,7 @@ GameObject:
   - component: {fileID: 866175620}
   - component: {fileID: 866175619}
   m_Layer: 0
-  m_Name: LogSpawner
+  m_Name: ScrollingPlatformSpawner
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

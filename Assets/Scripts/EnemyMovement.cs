@@ -1,8 +1,9 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-public class DwarfMovement : MonoBehaviour
+public class EnemyMovement : MonoBehaviour
 {
-    [Tooltip("How fast the dwarf walks left on its own")]
+    [Tooltip("How fast the enemy walks left on its own")]
     public float walkSpeed = 2f;
 
     [Tooltip("Must match your world/log scrollSpeed so the ground feels solid under him")]
@@ -10,6 +11,7 @@ public class DwarfMovement : MonoBehaviour
 
     public float bounceForce = 12f;
     public float destroyX = -20f;
+    public string startMenuSceneName = "TitleCard";
     private Rigidbody2D rb;
 
     void Start()
@@ -20,7 +22,7 @@ public class DwarfMovement : MonoBehaviour
     //Physics safe update method
     void FixedUpdate()
     {
-        //Combines the dwarf's own left walk speed with your player's world scroll speed
+        //Combines the enemy's own left walk speed with your player's world scroll speed
         float totalSpeedLeft = walkSpeed + (PlayerMovement.HorizontalInput * worldScrollSpeed);
 
         //Keeps his vertical velocity intact so gravity still works normally
@@ -35,12 +37,12 @@ public class DwarfMovement : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        //check if it is the player that bumped into the dwarf
+        //check if it is the player that bumped into the enemy
         if (collision.gameObject.CompareTag("Player"))
         {
             foreach (ContactPoint2D contact in collision.contacts)
             {
-                //Normal points downward (-1) so check if we are coming down from the top on the dwarf
+                //Normal points downward (-1) so check if we are coming down from the top on the enemy
                 //less than -0.5 gives us some leeway ex. less than -0.5 until -1
                 if (contact.normal.y < -0.5f)
                 {
@@ -52,11 +54,13 @@ public class DwarfMovement : MonoBehaviour
                         playerRb.linearVelocity = new Vector2(playerRb.linearVelocity.x, bounceForce);
                     }
                     
-                    //Destroy the dwarf
+                    //Destroy the enemy
                     Destroy(gameObject);
                     return;
                 }
             }
+            //If none of the contact points were on top of the head, the player hit the side 
+            SceneManager.LoadScene(startMenuSceneName);
         }
     }
 }
